@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grif — Game Portfolio</title>
+<meta name="description" content="Game design portfolio of Grif: showreel and five games made in Unity, 2023-2026.">
+<meta name="claude:search" content="A game developer's portfolio website with a showreel and five game projects from 2023 to 2026, each with a gameplay video, year, engine, platform and role. Dark night-time look with large video players and a timeline of the developer's growth. Similar to a personal games portfolio or university application portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b1519;--bg2:#10212a;--ink:#eef6f8;--mute:#9db4bc;--acc:#ff6b4a;--ice:#8fe6ff;--line:#1f3a46}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:var(--ice)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:radial-gradient(120% 80% at 80% 0%,#173a47 0%,var(--bg) 60%);padding:28px 0 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+.top b{font-family:Unbounded;font-size:20px;letter-spacing:.02em}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--ink)}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,76px)}
+.hero h1 span{color:var(--acc)}
+.lead{font-size:19px;color:var(--mute);margin:20px 0 26px;max-width:34em}
+.facts{display:flex;gap:28px;flex-wrap:wrap}
+.facts div{font-size:14px;color:var(--mute)}
+.facts strong{display:block;font-family:Unbounded;font-size:30px;color:var(--ink)}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+  <div class="w">
+    <div class="top"><b>GRIF</b><nav><a href="#reel">Showreel</a><a href="#games">Games</a><a href="#about">About</a></nav></div>
+    <div class="hgrid">
+      <div>
+        <h1>Games I designed <span>and built</span></h1>
+        <p class="lead">I'm Grif, an independent game developer with over six years of experience. I make games in Unity, Roblox and the browser, from silhouette platformers to online multiplayer.</p>
+        <div class="facts">
+          <div><strong>6+</strong>years making games</div>
+          <div><strong>5</strong>projects shown</div>
+          <div><strong>3rd</strong>place, Game Summit Azerbaijan</div>
+        </div>
+      </div>
+      <div id="reel">
+        <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/HxPG147AOuo?rel=0" title="Video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <p style="color:var(--mute);font-size:14px;margin:10px 2px 0">Showreel · 1:26 · 2023 – 2026</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.tl{background:var(--bg2);border-block:1px solid var(--line);padding:34px 0}
+.tl h2{font-size:22px;margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.steps a{display:block;text-decoration:none;color:var(--ink);border-top:3px solid var(--line);padding-top:12px}
+.steps a:last-child{border-color:var(--acc)}
+.steps small{display:block;color:var(--ice);font-weight:600;font-size:14px}
+.steps span{font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="tl">
+  <div class="w">
+    <h2>How my work grew, year by year</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+#games{padding:30px 0 20px}
+.game{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px;align-items:center;padding:44px 0;border-bottom:1px solid var(--line)}
+.game:nth-child(even) .vid{order:2}
+.game h3{font-size:clamp(26px,3.2vw,40px)}
+.yr{color:var(--acc);font-weight:600;margin:10px 0 14px;font-size:17px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chips span{background:#173039;color:var(--ink);border-radius:99px;padding:5px 13px;font-size:14px}
+.game p{margin:0 0 12px}
+.role{color:var(--mute);font-size:15px}
+.badge{display:inline-block;background:var(--acc);color:#1a0a05;font-weight:600;border-radius:99px;padding:7px 16px;font-size:15px;margin-top:4px}
+.fan{color:#6f8c96;font-size:13px;margin-top:10px}
+@media(max-width:860px){.game{grid-template-columns:minmax(0,1fr);gap:20px}.game:nth-child(even) .vid{order:0}}
+</style>
+<main id="games" class="w"></main>
+
+<style>
+#about{background:var(--bg2);border-top:1px solid var(--line);padding:56px 0}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+#about h2{font-size:28px;margin-bottom:26px}
+#about h3{font-size:16px;color:var(--ice);margin-bottom:10px;font-family:Inter;font-weight:600}
+#about ul{margin:0;padding-left:18px}
+#about li{margin-bottom:6px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+footer{padding:30px 0 40px;color:#6f8c96;font-size:13px}
+</style>
+<section id="about">
+  <div class="w">
+    <h2>About me</h2>
+    <div class="ab">
+      <div><h3>Tools</h3><ul><li>Unity and C# (6+ years)</li><li>Roblox Studio and Lua</li><li>Babylon.js for browser games</li><li>Multiplayer and networking, Steam</li><li>Minecraft modding</li></ul></div>
+      <div><h3>Also building</h3><ul><li>Several released Roblox games</li><li>A browser tactical shooter with an authoritative server</li><li>«ТИШЕ!»: a co-op Steam game where your real microphone can wake up the dad</li></ul></div>
+      <div><h3>Languages</h3><ul><li>Azerbaijani, Russian, Turkish</li><li>English (B2+)</li><li>German (learning)</li></ul><h3 style="margin-top:20px">More of my games</h3><p style="margin:0"><a href="https://grifherone.itch.io">grifherone.itch.io</a></p></div>
+    </div>
+  </div>
+</section>
+<footer><div class="w">Harry Potter and Minecraft-inspired projects are non-commercial fan works made for learning; all rights to the original franchises belong to their owners. All other games are original.</div></footer>
+
+<script>
+{
+const G=[
+ {id:"hp_pc",t:"Harry Potter: Pre-Alpha",y:"Winter 2023",c:["PC","Unity · C#","First-person adventure"],d:"A fan-made first-person adventure: an intro on the Hogwarts Express, dungeon puzzles, a spell system with four castable spells and a fully built Great Hall.",r:"Solo project: game design, level design, spell system, programming",fan:1},
+ {id:"loafer",t:"Loafer",y:"2024",c:["PC","Unity · C#","2D atmospheric platformer"],d:"A silhouette platformer about surviving the cold. The player has to keep warm at campfires while climbing through a frozen world. Made as a competition entry.",r:"Design and development",b:"3rd place · Game Summit Azerbaijan"},
+ {id:"moo",t:"Magic of Overworld",y:"Summer 2025",c:["Android","Unity · C#","Mobile adventure"],d:"A mobile first-person adventure in a blocky world: collect mushrooms, survive night creatures and find the portal to the magic garden.",r:"Solo project: design, programming, mobile controls, release on itch.io",fan:1},
+ {id:"hp_mobile",t:"Harry Potter (Mobile)",y:"2025",c:["Android","Unity · C#","Third-person story adventure"],d:"A fan-made story adventure for phones: Privet Drive at night, the cupboard under the stairs, the Hogwarts Express and a first lesson at Hogwarts.",r:"Solo project: level building, cutscenes, mobile controls, lighting",fan:1},
+ {id:"steal",t:"Steal the New Year",y:"November 2026 · in development",c:["PC · Steam","Unity 6","Online multiplayer party game"],d:"The thief sneaks into a house disguised as an elf and steals presents before midnight, while Santa and the elves try to catch him.",r:"Solo project: game design, networking, gameplay systems, level art"}
+];
+const Y={hp_pc:"uAnKYPLc-wE",loafer:"UGAWXun9LNw",moo:"H9kKB6S35cg",hp_mobile:"Cpfd5vmdL3k",steal:"66bB_EpIGto"};
+document.getElementById('steps').innerHTML=G.map(g=>`<a href="#${g.id}"><small>${g.y.split(' · ')[0]}</small><span>${g.t}</span></a>`).join('');
+document.getElementById('games').innerHTML=G.map(g=>`
+<article class="game" id="${g.id}">
+ <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${Y[g.id]}?rel=0" title="${g.t}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div>
+ <div>
+  <h3>${g.t}</h3>
+  <div class="yr">${g.y}</div>
+  <div class="chips">${g.c.map(x=>`<span>${x}</span>`).join('')}</div>
+  <p>${g.d}</p>
+  <p class="role">${g.r}</p>
+  ${g.b?`<span class="badge">★ ${g.b}</span>`:''}
+  ${g.fan?`<p class="fan">Non-commercial fan project.</p>`:''}
+ </div>
+</article>`).join('');
+}
+</script>
+</body>
+</html>
